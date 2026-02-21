@@ -1,4 +1,4 @@
-# case-study-HPS-Schweiz
+# Referenzprojekt Annual Report HPS Schweiz
 Case Study Geschäftsbericht HPS Schweiz
 
 * **Company:** Helvetic Precision Systems AG
